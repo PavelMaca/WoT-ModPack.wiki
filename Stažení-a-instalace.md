@@ -1,9 +1,9 @@
 # Stažení 
 Zde je ke stažení [aktuální verze](../releases/latest).
 
-Starší verze balíčku naleznete zde: [Historie](../releases)  
-*Vyberte verzi a klikněte na ikonu `zip`*  
-![](http://oi60.tinypic.com/13ygfgg.jpg)  
+Starší verze balíčku naleznete zde: [starší verze](../releases)  
+*Vyberte verzi a klikněte na odkaz `Source code (zip)`
+![](http://oi61.tinypic.com/j79ero.jpg)  
 
 
 # Instalace
