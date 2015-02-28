@@ -1,7 +1,7 @@
 # Stažení 
-Zde je ke stažení [aktuální verze](../releases/latest).
+Zde je ke stažení [aktuální verze](../releases/latest).  
+Případně můžete procházet [starší verze](../releases).  
 
-Starší verze balíčku naleznete zde: [starší verze](../releases)  
 **Balíček stáhnete kliknutím na odkaz `Source code (zip)`**
 ![](http://oi61.tinypic.com/j79ero.jpg)  
 
