@@ -1,6 +1,6 @@
 #Navigace
 
-- **Popis modifikací**
+- **[[Popis modifikací]]**
  - [[Hangár]]
  - [[Načítání bitvy]]
  - [[Bitva]]
