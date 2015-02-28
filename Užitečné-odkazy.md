@@ -1,0 +1,6 @@
+- [RU/EN Hitzone skiny](http://www.koreanrandom.com/forum/topic/1475-)
+- [WoT Tools](http://forum.worldoftanks.eu/index.php?/topic/308481-)
+- [ATAC!](http://www.rf-cheats.ru/forum/showthread.php?t=216303)
+- [Hangar tooltips](http://forum.worldoftanks.com/index.php?/topic/409877-)
+- [Spotted vehicle direction on aim circle+](http://forum.worldoftanks.eu/index.php?/topic/441147-)
+- [Update info](http://forum.worldoftanks.eu/index.php?/topic/464623-)
