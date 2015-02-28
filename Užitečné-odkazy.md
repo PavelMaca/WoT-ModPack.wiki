@@ -4,3 +4,4 @@
 - [Hangar tooltips](http://forum.worldoftanks.com/index.php?/topic/409877-)
 - [Spotted vehicle direction on aim circle+](http://forum.worldoftanks.eu/index.php?/topic/441147-)
 - [Update info](http://forum.worldoftanks.eu/index.php?/topic/464623-)
+- [Firefly](http://forum.worldoftanks.ru/index.php?/topic/1539125-)
