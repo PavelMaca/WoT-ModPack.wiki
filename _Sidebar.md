@@ -5,5 +5,5 @@
  - Načítání bitvy
  - Bitva
  - Ostatní
-- **Seznam použitých modifikací**
+- **Seznam použitých módů**
 - **Užitečné odkazy**
