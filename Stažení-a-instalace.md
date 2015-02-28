@@ -1,7 +1,7 @@
 # Stažení 
-Zde je ke stažení [aktuální verze](../../archive/production.zip).
+Zde je ke stažení [aktuální verze](../archive/production.zip).
 
-Starší verze balíčku naleznete zde: [Historie](../../tags)  
+Starší verze balíčku naleznete zde: [Historie](../tags)  
 *Vyberte verzi a klikněte na ikonu `zip`*  
 ![](http://oi60.tinypic.com/13ygfgg.jpg)  
 
