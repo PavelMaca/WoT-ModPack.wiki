@@ -1,9 +1,9 @@
-**Navigace**
-- Hangár
-- Načítání bitvy
-- Bitva
-- Ostatní
+#Navigace
 
-- Seznam použitých modifikací
-
-- Užitečné odkazy
+- **Popis modifikací**
+ - Hangár
+ - Načítání bitvy
+ - Bitva
+ - Ostatní
+- **Seznam použitých modifikací**
+- **Užitečné odkazy**
