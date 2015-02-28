@@ -1,0 +1,1 @@
+Aktuální verze je vždy ke stažení zde: https://github.com/PavelMaca/WoT-ModPack/archive/production.zip
