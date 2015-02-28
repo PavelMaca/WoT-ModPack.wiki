@@ -1,4 +1,4 @@
-Navigace
+**Navigace**
 - Hangár
 - Načítání bitvy
 - Bitva
