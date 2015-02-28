@@ -1,0 +1,8 @@
+- [AutoEquip](http://forum.worldoftanks.ru/index.php?/topic/1436002-) - [(old)](http://forum.worldoftanks.ru/index.php?/topic/1450681-)
+- [Team HP Pool Bar](http://forum.worldoftanks.ru/index.php?/topic/1385404-) - [(orig)](http://forum.worldoftanks.eu/index.php?/topic/374447-)
+- [Clan mod](http://forum.worldoftanks.eu/index.php?/topic/387281-)
+- [Crew XP](http://forum.worldoftanks.ru/index.php?/topic/1413292-)
+- [TS Mod](http://forum.worldoftanks.eu/index.php?/topic/433614-)
+- [Auto-aim](http://forum.worldoftanks.eu/index.php?/topic/441413-)
+- [Battle Assistant](http://forum.worldoftanks.ru/index.php?/topic/1389614-)
+- [Research Watchdog](http://forum.worldoftanks.eu/index.php?/topic/457788-)
