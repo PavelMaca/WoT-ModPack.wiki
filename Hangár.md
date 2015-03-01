@@ -3,13 +3,18 @@
 [img_daily_stats]:http://imagizer.imageshack.us/a/img23/217/0w84.jpg
 
 #Hangár
-![img_hangar]
-- Rozšířený služební záznam
-- Info o tanku v okně s četou
-- Statistiky u hráčů v rotách
+- Hodiny
+- Ping  
+![img_hangar]  
 
-### Filtrování tanků v hangáru
-![img_hangar_filter]
+## Rozšířený služební záznam
+- Denních statistiky
+- Upozornění na možnost výzkumu nových modulů a vozidel
+- Blížící se CW
+- Info o aktualizaci balíčku (TODO)  
+![img_daily_stats]  
 
-### Denní statistika
-![img_daily_stats]
+## Výběr tanků
+- Jednořádkový
+- Rozšířený filter (XVM)
+- Info o tanku přímo ve slotu
