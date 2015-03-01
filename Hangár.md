@@ -18,3 +18,11 @@
 - Jednořádkový
 - Rozšířený filter (XVM)
 - Info o tanku přímo ve slotu
+
+## Posádka
+- Potřebnné XP pro další schopnost
+- Rozšíření popis schopností
+
+## Vybavení
+- Automatické přesouvání sítě a binocularu
+- Rozšíření popis
