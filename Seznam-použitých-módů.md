@@ -1,5 +1,5 @@
 - [Denní statistika - by tratatank](http://www.koreanrandom.com/forum/topic/12373-)
-- [Panel poškození](http://forum.worldoftanks.ru/index.php?/topic/633723-) - [(s úhlováním)](http://forum.worldoftanks.eu/index.php?/topic/202794-)
+- [Panel poškození](http://forum.worldoftanks.ru/index.php?/topic/1594349-) - [starý](http://forum.worldoftanks.ru/index.php?/topic/633723-) - [(s úhlováním)](http://forum.worldoftanks.eu/index.php?/topic/202794-)
 - [J1mB0's](http://forum.worldoftanks.eu/index.php?/topic/56831-)
 - [Demoklův meč](http://forum.worldoftanks.ru/index.php?/topic/532320-)
 - [Info panel](http://forum.worldoftanks.eu/index.php?/topic/263260-) [(old)](http://forum.worldoftanks.ru/index.php?/topic/795529-)
