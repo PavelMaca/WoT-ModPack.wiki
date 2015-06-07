@@ -15,4 +15,3 @@
 - [Auto-aim](http://forum.worldoftanks.eu/index.php?/topic/441413-)
 - [Battle Assistant](http://forum.worldoftanks.ru/index.php?/topic/1389614-)
 - [Research Watchdog](http://forum.worldoftanks.eu/index.php?/topic/457788-)
-- [Armoring extended](http://forum.worldoftanks.ru/index.php?/topic/1526569-)
