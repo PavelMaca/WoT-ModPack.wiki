@@ -8,7 +8,6 @@
 - [HD minimapa](http://forum.worldoftanks.eu/index.php?/topic/95330-)
 - [Ukazatel od kud na vás střílí](http://www.curse.com/wot-mods/worldoftanks/accurate-damage-indicator)
 - [Enhanced customizeable Radial Menu](http://forum.worldoftanks.eu/index.php?/topic/184767-)  [(autor)](http://blogtanker.ru/nastraivaemoe-boevoe-menyu-dlya-world-of-tanks.html)
-- [AutoEquip](http://forum.worldoftanks.ru/index.php?/topic/1436002-) - [(old)](http://forum.worldoftanks.ru/index.php?/topic/1450681-)
 - [Team HP Pool Bar](http://forum.worldoftanks.ru/index.php?/topic/1385404-) - [(orig)](http://forum.worldoftanks.eu/index.php?/topic/374447-)
 - [Clan mod](http://forum.worldoftanks.eu/index.php?/topic/387281-)
 - [Crew XP](http://forum.worldoftanks.ru/index.php?/topic/1413292-)
