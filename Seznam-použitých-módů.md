@@ -9,7 +9,7 @@
 - [Ukazatel od kud na vás střílí](http://www.curse.com/wot-mods/worldoftanks/accurate-damage-indicator)
 - [Enhanced customizeable Radial Menu](http://forum.worldoftanks.eu/index.php?/topic/184767-)  [(autor)](http://blogtanker.ru/nastraivaemoe-boevoe-menyu-dlya-world-of-tanks.html)
 - [Team HP Pool Bar](http://forum.worldoftanks.ru/index.php?/topic/1385404-) - [(orig)](http://forum.worldoftanks.eu/index.php?/topic/374447-)
-- [Clan mod](http://forum.worldoftanks.eu/index.php?/topic/387281-)
+- [Clan mod](http://forum.worldoftanks.eu/index.php?/topic/387281-) - [source](https://bitbucket.org/BONNe1704/clanmod/overview)
 - [Crew XP](http://forum.worldoftanks.eu/index.php?/topic/483697-) - [(ru forum)](http://forum.worldoftanks.ru/index.php?/topic/1413292-)
 - [TS Mod](http://forum.worldoftanks.eu/index.php?/topic/433614-)
 - [Auto-aim](http://forum.worldoftanks.eu/index.php?/topic/441413-)
