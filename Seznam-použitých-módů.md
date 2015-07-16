@@ -6,7 +6,7 @@
 - [Pogs contour icon mod 3.x Oxmaster](http://forum.worldoftanks.eu/index.php?/topic/401059-) - [(old)](http://forum.worldoftanks.eu/index.php?/topic/157733-)
 - [Zvýraznění vagónu](http://worldoftanks.curseforge.com/wot-skins/visible-rail-carts/)
 - [HD minimapa](http://forum.worldoftanks.eu/index.php?/topic/95330-)
-- [Ukazatel od kud na vás střílí](http://www.curse.com/wot-mods/worldoftanks/accurate-damage-indicator)
+- [Ukazatel od kud na vás střílí - poVitter](http://www.curse.com/wot-mods/worldoftanks/accurate-damage-indicator)
 - [Enhanced customizeable Radial Menu](http://forum.worldoftanks.eu/index.php?/topic/184767-)  [(autor)](http://blogtanker.ru/nastraivaemoe-boevoe-menyu-dlya-world-of-tanks.html)
 - [Team HP Pool Bar](http://forum.worldoftanks.ru/index.php?/topic/1385404-) - [(orig)](http://forum.worldoftanks.eu/index.php?/topic/374447-)
 - [Clan mod](http://forum.worldoftanks.eu/index.php?/topic/387281-) - [source](https://bitbucket.org/BONNe1704/clanmod/overview)
