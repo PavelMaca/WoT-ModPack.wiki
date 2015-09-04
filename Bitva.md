@@ -5,6 +5,7 @@
 [img_minimap]:https://raw.githubusercontent.com/PavelMaca/WoT-ModPack/gh-pages/images/minimap.jpg
 [img_dmg_direction]:https://raw.githubusercontent.com/PavelMaca/WoT-ModPack/gh-pages/images/damage_direction.jpg
 [img_tank_info]:https://raw.githubusercontent.com/PavelMaca/WoT-ModPack/gh-pages/images/tank_info.jpg
+[img_arty]:https://raw.githubusercontent.com/PavelMaca/WoT-ModPack/gh-pages/images/arty_crosshair.jpg
 
 
 Velikost poškození je obarvená podle typu
@@ -23,6 +24,11 @@ Velikost poškození je obarvená podle typu
 | ~ čas nabíjení nepřítele  | % vašeho HP                                |
 
 ![img_scope]
+
+- Rozšířený arty zaměřovač s kruhy ukazující místo dopadu při pohybu nepřítele
+![img_arty]
+- Zaměřovač po dráze letu v arty módu pomocí tlačítka **J**
+
 
 ### Seznam hráčů
 **Žárovičky**: 
