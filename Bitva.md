@@ -4,7 +4,7 @@
 [img_dmg_log]:https://raw.githubusercontent.com/PavelMaca/WoT-ModPack/gh-pages/images/battle_top.jpg
 [img_minimap]:https://raw.githubusercontent.com/PavelMaca/WoT-ModPack/gh-pages/images/minimap.jpg
 [img_dmg_direction]:https://raw.githubusercontent.com/PavelMaca/WoT-ModPack/gh-pages/images/damage_direction.jpg
-
+[img_tank_info]:https://raw.githubusercontent.com/PavelMaca/WoT-ModPack/gh-pages/images/tank_info.jpg
 
 
 Velikost poškození je obarvená podle typu
@@ -49,3 +49,6 @@ Velikost poškození je obarvená podle typu
  - ukazuje čas od zásahu po dobu 10s
 ![img_dmg_direction]
 
+# Info nad tankama
+ - Statistika | Procent výher s tankem / Počet bitev s tankem
+![img_tank_info]
