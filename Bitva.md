@@ -1,12 +1,9 @@
-[img_dmg_panel]:http://imagizer.imageshack.us/a/img198/8062/w6cx.jpg
-[img_scope]:http://imagizer.imageshack.us/a/img268/5456/hl2z.jpg
-[img_icons]:http://imagizer.imageshack.us/a/img62/2331/9ep0.jpg
+[img_dmg_panel]:https://raw.githubusercontent.com/PavelMaca/WoT-ModPack/gh-pages/images/damage_panel.jpg
+[img_scope]:https://raw.githubusercontent.com/PavelMaca/WoT-ModPack/gh-pages/images/crosshair.jpg
+[img_icons]:https://raw.githubusercontent.com/PavelMaca/WoT-ModPack/gh-pages/images/battle_right_panel.jpg
 
 
-První se zobrazí čas zásahu obarven podle typu munice,
-- zlatá = premiová munice
-
-další je velikost poškození obarvená podle typu
+Velikost poškození je obarvená podle typu
 - zlatá = výstřel
 - červená = požár
 - šedá = náraz
