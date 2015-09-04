@@ -1,7 +1,9 @@
-[img_battle_loading]:http://imagizer.imageshack.us/a/img546/2107/6jha.jpg
+[img_battle_loading]:https://raw.githubusercontent.com/PavelMaca/WoT-ModPack/gh-pages/images/battle_loading.jpg
 
-Jméno hráče - % výher - statistika - počet bitev | počet bitev s vozidlem
- - opačně pro druhou stranu
- - stejné v bitvě pokud stisknete TAB
- 
+- Šance na výhru
+- Tier bitvy
+- Vlajky hráčů 
+
+- Statistiky: *Jméno hráče - % výher - statistika - počet bitev | počet bitev s vozidlem*
+
 ![img_battle_loading]
