@@ -23,7 +23,6 @@
 ![img_hangar_stats_day2]
 - Upozornění na možnost výzkumu nových modulů a vozidel  
 ![img_hangar_research]
-- Blížící se CW
 
 ## Výběr tanků
 - Jednořádkový
