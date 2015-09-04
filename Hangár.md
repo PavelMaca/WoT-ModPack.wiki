@@ -16,7 +16,7 @@
 
 
 ## Rozšířený služební záznam
-- Denních statistiky  
+- Denní statistiky  
 ![img_hangar_stats_battle]
 ![img_hangar_stats_day1]
 ![img_hangar_stats_day2]
