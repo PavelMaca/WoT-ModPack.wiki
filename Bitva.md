@@ -50,5 +50,5 @@ Velikost poškození je obarvená podle typu
 ![img_dmg_direction]
 
 # Info nad tankama
- - Statistika | Procent výher s tankem / Počet bitev s tankem
+ - Po stisku ALT: *Statistika | Procent výher s tankem / Počet bitev s tankem*  
 ![img_tank_info]
