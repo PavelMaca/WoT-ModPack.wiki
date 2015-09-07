@@ -7,7 +7,6 @@
 [img_hangar_crew]:https://raw.githubusercontent.com/PavelMaca/WoT-ModPack/gh-pages/images/crew_xp.jpg
 [img_hangar_carosel]:https://raw.githubusercontent.com/PavelMaca/WoT-ModPack/gh-pages/images/xvm_carosel.jpg
 
-## Hangár
 - Hodiny v pravé horní části
 
 ![img_hangar_clock]
