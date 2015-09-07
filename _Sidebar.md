@@ -1,6 +1,6 @@
 #Navigace
 - **[[Instalace]]**
-- **[[Screenshoty]]**
+- **[[Náhledy]]**
 - **[[Popis modifikací]]**
  - [[Hangár]]
  - [[Načítání bitvy]]
