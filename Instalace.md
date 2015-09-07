@@ -1,6 +1,5 @@
 [img_xvm_setting]:https://raw.githubusercontent.com/PavelMaca/WoT-ModPack/gh-pages/images/xvm_setting.jpg
 
-## Instalace
 Po otevření staženého souboru uvnitř naleznete složky `res_mods` a `res`.
 Její obsah zkopírujte do složky
 `C:\Games\World_of_Tanks`
