@@ -4,6 +4,6 @@
 - Tier bitvy
 - Vlajky hráčů 
 
-- Statistiky: *Jméno hráče - % výher - statistika - počet bitev | počet bitev s vozidlem*
+- Statistiky: **Jméno hráče - % výher - statistika - počet bitev | počet bitev s vozidlem**
 
 ![img_battle_loading]
